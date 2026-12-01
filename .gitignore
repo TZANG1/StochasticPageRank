@@ -1,0 +1,29 @@
+# --- data: large, rebuilt by the pipeline (see README) ---
+data/*
+_to_delete/
+*.bz2
+*.bz2.part
+*.bz2index
+*.sql.gz
+
+# keep only the small result tables
+!data/model/
+data/model/*
+!data/model/*.json
+!data/model/*.csv
+
+# --- Python ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# --- macOS / editors ---
+.DS_Store
+.vscode/
+.idea/
+
+# --- secrets ---
+.env
+.env.*
